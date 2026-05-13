@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nairobi Local | Term 3 Design Task</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .glass-nav { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(0,0,0,0.05); }
+        .hero-zoom { overflow: hidden; }
+        .hero-zoom img { transition: transform 20s linear; transform: scale(1); }
+        .hero-zoom:hover img { transform: scale(1.2); }
+        .attraction-card { transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        .attraction-card:hover { transform: translateY(-12px); }
+        .custom-gradient { background: linear-gradient(135deg, #065f46 0%, #059669 100%); }
+    </style>
+</head>
+<body class="bg-slate-50">
+
+    <!-- 🧭 TOP NAVIGATION (Objective: Layout & Color Scheme) -->
+    <nav class="fixed w-full z-50 glass-nav px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-emerald-600 rounded-lg flex items-center justify-center text-white font-bold">N</div>
+                <span class="text-xl font-extrabold tracking-tighter text-slate-900 uppercase">Nairobi Guide</span>
+            </div>
+            <div class="hidden md:flex gap-8 text-sm font-bold uppercase tracking-widest text-slate-600">
+                <a href="#home" class="hover:text-emerald-600 transition">Welcome</a>
+                <a href="#about" class="hover:text-emerald-600 transition">About</a>
+                <a href="#explore" class="hover:text-emerald-600 transition">Must-See</a>
+                <a href="#contact" class="hover:text-emerald-600 transition">Connect</a>
+            </div>
+            <button class="bg-emerald-600 text-white px-6 py-2 rounded-full text-xs font-black uppercase hover:bg-emerald-700 transition">Book Tour</button>
+        </div>
+    </nav>
+
+    <!-- 🌟 PAGE 1: HOMEPAGE (Objective: Introduction & Special Qualities) -->
+    <header id="home" class="relative h-screen flex items-center justify-center hero-zoom pt-16">
+        <img src="https://images.unsplash.com/photo-1610450950066-64673634032d?q=80&w=2070&auto=format&fit=crop" class="absolute inset-0 w-full h-full object-cover" alt="Nairobi Skyline">
+        <div class="absolute inset-0 bg-black/40"></div>
+        
+        <div class="relative z-10 text-center text-white px-6">
+            <span class="inline-block px-4 py-1 border border-white/30 rounded-full text-xs font-bold uppercase tracking-[0.3em] mb-6 backdrop-blur-sm">Karibu Nairobi</span>
+            <h1 class="text-6xl md:text-9xl font-extrabold leading-none mb-6">Green City <br><span class="text-emerald-400 italic">In The Sun</span></h1>
+            <p class="max-w-2xl mx-auto text-lg md:text-xl font-light opacity-90 mb-10">
+                Where wild safaris meet urban energy. Nairobi is the vibrant heart of East Africa, home to unique wildlife sanctuaries and a world-class culinary scene.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#explore" class="bg-white text-emerald-900 px-10 py-4 rounded-xl font-black uppercase text-sm shadow-2xl">Start Exploring</a>
+                <div class="flex items-center gap-3 px-6 py-4 bg-white/10 backdrop-blur-md rounded-xl border border-white/20">
+                    <div class="w-3 h-3 bg-emerald-400 rounded-full animate-pulse"></div>
+                    <span class="text-xs font-bold uppercase tracking-widest">24°C Sunny</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 🦒 PAGE 2: ATTRACTIONS (Objective: 3-5 Recommendations with Images & Links) -->
+    <section id="explore" class="py-32 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+                <div class="max-w-xl">
+                    <h2 class="text-xs font-black text-emerald-600 uppercase tracking-[0.4em] mb-4">Recommended</h2>
+                    <h3 class="text-5xl font-extrabold text-slate-900 leading-tight">Curated Local <br>Attractions</h3>
+                </div>
+                <p class="text-slate-500 font-medium max-w-sm">Hand-picked locations that define the soul of our city, from conservation hubs to cultural landmarks.</p>
+            </div>
+
+            <!-- Attractions Grid -->
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <!-- Attraction 1 -->
+                <div class="attraction-card group bg-white rounded-[2rem] overflow-hidden shadow-sm hover:shadow-2xl border border-slate-100">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1547466832-174001e46a55?q=80&w=1974&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition duration-700" alt="Elephant Orphanage">
+                        <div class="absolute top-6 left-6 bg-white/90 backdrop-blur-md px-4 py-2 rounded-full text-[10px] font-black uppercase text-emerald-700">Conservation</div>
+                    </div>
+                    <div class="p-10">
+                        <h4 class="text-2xl font-extrabold mb-4">Sheldrick Trust</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-8">Rescue and rehabilitation center for orphaned elephants. Visit during feeding time for an unforgettable experience.</p>
+                        <a href="https://www.sheldrickwildlifetrust.org/" target="_blank" class="flex items-center gap-2 text-emerald-600 font-black text-xs uppercase tracking-widest hover:gap-4 transition-all">
+                            Visit Site <span>→</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Attraction 2 -->
+                <div class="attraction-card group bg-white rounded-[2rem] overflow-hidden shadow-sm hover:shadow-2xl border border-slate-100">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1575881889061-f8fc44257235?q=80&w=2071&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition duration-700" alt="Karura Forest">
+                        <div class="absolute top-6 left-6 bg-white/90 backdrop-blur-md px-4 py-2 rounded-full text-[10px] font-black uppercase text-emerald-700">Adventure</div>
+                    </div>
+                    <div class="p-10">
+                        <h4 class="text-2xl font-extrabold mb-4">Karura Forest</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-8">An urban forest paradise perfect for biking, walking, and exploring waterfalls in the middle of the city.</p>
+                        <a href="https://www.friendsofkarura.org/" target="_blank" class="flex items-center gap-2 text-emerald-600 font-black text-xs uppercase tracking-widest hover:gap-4 transition-all">
+                            Explore Trails <span>→</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Attraction 3 -->
+                <div class="attraction-card group bg-white rounded-[2rem] overflow-hidden shadow-sm hover:shadow-2xl border border-slate-100">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?q=80&w=2068&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition duration-700" alt="Safari Walk">
+                        <div class="absolute top-6 left-6 bg-white/90 backdrop-blur-md px-4 py-2 rounded-full text-[10px] font-black uppercase text-emerald-700">Wildlife</div>
+                    </div>
+                    <div class="p-10">
+                        <h4 class="text-2xl font-extrabold mb-4">Nairobi Safari Walk</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-8">A raised wooden boardwalk that offers the best vantage point for spotting leopards, rhinos, and rare trees.</p>
+                        <a href="https://www.kws.go.ke/" target="_blank" class="flex items-center gap-2 text-emerald-600 font-black text-xs uppercase tracking-widest hover:gap-4 transition-all">
+                            Park Info <span>→</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 📊 TASK 2 CHECKLIST FOOTER -->
+    <footer id="contact" class="custom-gradient py-24 px-6 text-white text-center">
+        <div class="max-w-4xl mx-auto">
+            <h4 class="text-4xl font-extrabold mb-8 uppercase italic">Ready to present?</h4>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-16">
+                <div class="bg-white/10 p-4 rounded-xl border border-white/10 text-[10px] font-bold uppercase">Homepage Active</div>
+                <div class="bg-white/10 p-4 rounded-xl border border-white/10 text-[10px] font-bold uppercase">3+ Attractions</div>
+                <div class="bg-white/10 p-4 rounded-xl border border-white/10 text-[10px] font-bold uppercase">Mobile Responsive</div>
+                <div class="bg-white/10 p-4 rounded-xl border border-white/10 text-[10px] font-bold uppercase">External Links</div>
+            </div>
+            <p class="text-emerald-100 text-xs font-bold uppercase tracking-widest mb-4">Design Week 4 | Grade 7 I&S - Design</p>
+            <div class="w-full h-px bg-white/20 mb-8"></div>
+            <p class="opacity-60 text-[10px] font-bold uppercase tracking-[0.5em]">Created by Boreka Systems 2026</p>
+        </div>
+    </footer>
+
+</body>
+</html>
